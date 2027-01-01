@@ -78,7 +78,7 @@ Developed a two-page interactive dashboard using a dedicated date table, data mo
 
 #### Page 1 — Executive Overview
 
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](./screenshots/executive_overview.png)
 
 - Overall SLA performance
 - Average response and resolution times
@@ -89,7 +89,7 @@ Developed a two-page interactive dashboard using a dedicated date table, data mo
 
 #### Page 2 — Agent Performance & Operational Bottlenecks
 
-![Agent Performance](screenshots/agent_performance.png)
+![Agent Performance](./screenshots/agent_performance.png)
 
 - Agent workload and SLA performance
 - Customer satisfaction by agent
@@ -97,13 +97,19 @@ Developed a two-page interactive dashboard using a dedicated date table, data mo
 - High-priority backlog
 - Support group performance
 
-### 4. Excel — Management Action Plan & What-If Analysis
+Page 3&4. Excel — Management Action Plan & What-If Analysis
 
 Translated analytical findings into six proposed management actions with measurable targets, responsible teams, priorities and implementation timelines.
 
 Applied Excel Goal Seek to estimate the improvement required to achieve 90% resolution SLA compliance.
 
-![SLA What-If Analysis](screenshots/sla_what_if_analysis.png)
+#### Management Action Plan
+
+![Management Action Plan](./screenshots/management_action_plan.png)
+
+#### SLA What-If Analysis
+
+![SLA What-If Analysis](./screenshots/sla_what_if_analysis.png)
 
 ## Key Performance Indicators
 
